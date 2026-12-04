@@ -7,7 +7,7 @@
         "additionalProperties": false
       },
       "authority": "read",
-      "description": "Read display information, credits, credit prices and available free uses for the connected Pixelbank account.",
+      "description": "Read display information, credits, credit prices and available free uses for the connected PixelbankStudio account.",
       "tool": "pixelbank_read"
     },
     {
@@ -692,7 +692,7 @@
         "additionalProperties": false
       },
       "authority": "write",
-      "description": "Prepare owned images, layer settings and a prompt for visual editing in Pixelbank. No image processing or workflow transition starts.",
+      "description": "Prepare owned images, layer settings and a prompt for visual editing in PixelbankStudio. No image processing or workflow transition starts.",
       "tool": "pixelbank_edit"
     },
     {
@@ -2214,7 +2214,7 @@
           "/arguments/maximum_credits"
         ]
       },
-      "description": "Generate from uploaded images: images[0] uses the generation-base upload purpose and later images generation-object; guide_image uses generation-guide and mask_image generation-mask. It returns a generation_id at once; poll pixelbank_read get_job with kind generation and that id as job_id. Prepare the Pixelbank web workspace when layers need visual composition.",
+      "description": "Generate from uploaded images: images[0] uses the generation-base upload purpose and later images generation-object; guide_image uses generation-guide and mask_image generation-mask. It returns a generation_id at once; poll pixelbank_read get_job with kind generation and that id as job_id. Prepare the PixelbankStudio web workspace when layers need visual composition.",
       "tool": "pixelbank_run"
     },
     {
@@ -3134,7 +3134,7 @@
         "openWorldHint": false,
         "readOnlyHint": true
       },
-      "description": "Read the Pixelbank account, owned images, animations, jobs, upscaling and workflow quotes, and saved workflows. Nothing is changed, charged or counted. Pass the action's arguments object as arguments. describe {arguments:{action}} returns an action's exact schema; call it before an unfamiliar action. Outline (? optional): get_account; list_assets{cursor?,limit?,namespace,tag?}; get_asset{filename,namespace}; quote_upscaling{factor,mode,source}; get_job{job_id,kind}; list_animations{cursor?,limit?}; get_animation{id}; list_animation_jobs; list_workflow_definitions; list_workflows{cursor?,limit?,status?}; get_workflow{run_id}; get_workflow_activity{run_id}; quote_workflow{request?,run_id}; describe{action?}.",
+      "description": "Read the PixelbankStudio account, owned images, animations, jobs, upscaling and workflow quotes, and saved workflows. Nothing is changed, charged or counted. Pass the action's arguments object as arguments. describe {arguments:{action}} returns an action's exact schema; call it before an unfamiliar action. Outline (? optional): get_account; list_assets{cursor?,limit?,namespace,tag?}; get_asset{filename,namespace}; quote_upscaling{factor,mode,source}; get_job{job_id,kind}; list_animations{cursor?,limit?}; get_animation{id}; list_animation_jobs; list_workflow_definitions; list_workflows{cursor?,limit?,status?}; get_workflow{run_id}; get_workflow_activity{run_id}; quote_workflow{request?,run_id}; describe{action?}.",
       "inputSchema": {
         "additionalProperties": false,
         "properties": {
