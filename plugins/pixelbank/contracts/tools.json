@@ -444,6 +444,29 @@
                   }
                 }
               },
+              "profile": {
+                "type": [
+                  "null",
+                  "object"
+                ],
+                "properties": {
+                  "age": {
+                    "type": "integer"
+                  },
+                  "height_cm": {
+                    "type": "integer"
+                  },
+                  "weight_kg": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "age",
+                  "height_cm",
+                  "weight_kg"
+                ],
+                "additionalProperties": false
+              },
               "quote_id": {
                 "type": "string"
               },
@@ -2862,6 +2885,29 @@
                     "type": "string"
                   }
                 }
+              },
+              "profile": {
+                "type": [
+                  "null",
+                  "object"
+                ],
+                "properties": {
+                  "age": {
+                    "type": "integer"
+                  },
+                  "height_cm": {
+                    "type": "integer"
+                  },
+                  "weight_kg": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "age",
+                  "height_cm",
+                  "weight_kg"
+                ],
+                "additionalProperties": false
               },
               "quote_id": {
                 "type": "string"

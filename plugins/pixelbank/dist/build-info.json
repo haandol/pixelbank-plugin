@@ -14,7 +14,7 @@
     "zod": "4.6.7"
   },
   "bundleSha256": "63d1a0bd5f5bade015f3a19e29ea1607dde8a55ec6cc8fd2b121ccbf1c56d3b5",
-  "contractsSha256": "4301a543f37aec4fc345c61007fe4094a0c94fa6bb44de7a12e032fe237eab9f",
+  "contractsSha256": "6fc38a7bff3f6233ac8153aa8f5f693115202d2cdcfe88ac62cb00dd98130ca4",
   "inputs": [
     "../../node_modules/@modelcontextprotocol/client/dist/ajvProvider-BIwGVY6G.mjs",
     "../../node_modules/@modelcontextprotocol/client/dist/chunk-DYPzFuB5.mjs",
